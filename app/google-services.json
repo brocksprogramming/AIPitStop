@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "723096547358",
+    "project_id": "aipitstop",
+    "storage_bucket": "aipitstop.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723096547358:android:dda55bf6f560c445747e0f",
+        "android_client_info": {
+          "package_name": "com.aipitstop.aipitstop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "723096547358-a71pbnc1n0fcaqd2581pga9kbi901shr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aipitstop.aipitstop",
+            "certificate_hash": "ce9eb3cb7387772c3b4295fb3158a694ac28feb6"
+          }
+        },
+        {
+          "client_id": "723096547358-hnioeapmb8a9l5odvtqv6meqoo2ltrqm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIiMyVnds0gs8QdNQA2aWc7VJ3WlmOm1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "723096547358-hnioeapmb8a9l5odvtqv6meqoo2ltrqm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

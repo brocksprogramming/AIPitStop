@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/rectangle_bg_amber_100"
+    tools:context=".Credit">
+
+    <TextView
+        android:id="@+id/txtCreditAttributions1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text='@string/first_credit'
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textStyle="italic"
+        app:layout_constraintBottom_toTopOf="@+id/txtCreditAttributions3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtCreditAttributions2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/second_credit"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textStyle="italic"
+        app:layout_constraintBottom_toTopOf="@id/txtCreditAttributions3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtCreditAttributions1" />
+
+    <TextView
+        android:id="@+id/txtCreditAttributions3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/third_credit"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textStyle="italic"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtCreditAttributions5"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/fifth_credit"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textStyle="italic"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/thanks"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginBottom="16dp"
+        android:text="A Big Thanks to:"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toTopOf="@+id/txtCreditAttributions1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/backToRegister"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_arrowleft_gray_903" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <!--suppress AndroidElementNotAllowed, AndroidElementNotAllowed, AndroidElementNotAllowed, AndroidElementNotAllowed -->
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <!--suppress AndroidElementNotAllowed, AndroidElementNotAllowed -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:paddingHorizontal="15dp"
+            android:paddingVertical="15dp"
+            android:background="@color/cardview_dark_background">
+
+            <!--suppress AndroidElementNotAllowed -->
+            <TextView
+                android:id="@+id/text_progress_bar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"
+                android:text="@{message}"
+                android:textSize="20sp"
+                tools:text="Loading.." />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

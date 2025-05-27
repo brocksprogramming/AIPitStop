@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+<color name="gray_900_75">#7518181b</color>
+  <color name="light_blue_600">#109dd2</color>
+  <color name="black_900_3f">#3f000000</color>
+  <color name="red_50">#fff1ec</color>
+  <color name="white_A700_cc">#ccffffff</color>
+  <color name="teal_500">#10a26f</color>
+  <color name="yellow_500">#fced21</color>
+  <color name="black_900">#000000</color>
+  <color name="bluegray_700_6c">#6c52525b</color>
+  <color name="gray_905">#18181b</color>
+  <color name="gray_904">#191919</color>
+  <color name="pink_300">#ff568b</color>
+  <color name="gray_600">#737373</color>
+  <color name="amber_400">#fbcd18</color>
+  <color name="amber_600">#fbb011</color>
+  <color name="gray_900">#222222</color>
+  <color name="bluegray_100">#d9d9d9</color>
+  <color name="gray_900_7a">#7a191919</color>
+  <color name="gray_200">#f0f0f0</color>
+  <color name="gray_101">#f5f5f5</color>
+  <color name="gray_300">#e4e4e4</color>
+  <color name="black_900_2d">#2d000000</color>
+  <color name="white_A700_81">#81ffffff</color>
+  <color name="gray_100">#f6f6f6</color>
+  <color name="indigo_400">#4f6cd2</color>
+  <color name="bluegray_700">#52525b</color>
+  <color name="indigo_200">#96a7e4</color>
+  <color name="bluegray_101">#d2d2d2</color>
+  <color name="white_A700">#ffffff</color>
+  <color name="gray_100_81">#81f5f5f5</color>
+</resources>

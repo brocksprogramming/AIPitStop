@@ -1,0 +1,17 @@
+Index: app/src/main/res/layout/fragment_discover.xml
+===================================================================
+diff --git a/app/src/main/res/layout/fragment_discover.xml b/app/src/main/res/layout/fragment_discover.xml
+--- a/app/src/main/res/layout/fragment_discover.xml	(revision c00204e58f279920618784118731958595d6118e)
++++ b/app/src/main/res/layout/fragment_discover.xml	(revision a7ddae277850e6acc0f658d6d6817561d9a8f459)
+@@ -111,9 +111,9 @@
+                             android:layout_weight="0.51"
+                             android:ellipsize="end"
+                             android:singleLine="true"
+-                            android:text="@string/lbl_jennifer_spade"
++                            android:text="@string/profile_name"
+                             android:textSize="20sp"
+-                            tools:text="@string/lbl_jennifer_spade"  />
++                            tools:text="@string/profile_name"  />
+ 
+                         <FrameLayout
+                             android:id="@+id/frameStackbellpin"

@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Color Palette -->
+    <color name="primaryColor">#1976D2</color>
+    <color name="secondaryColor">#FFFEEBB4</color>
+    <color name="accentColor">#FFFEEBB4</color>
+    <color name="backgroundColor">#FFFEEBB4</color>
+    <color name="textColor">#000000</color>
+
+    <!-- Text Styles -->
+    <style name="Theme.AIPitStop" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorSecondary">@color/secondaryColor</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:fontFamily">@font/roboto</item>
+    </style>
+
+    <style name="AppHeading" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">24sp</item>
+        <item name="fontFamily">@font/roboto</item>
+        <item name="android:textColor">@color/primaryColor</item>
+    </style>
+
+    <style name="AppButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/backgroundColor</item>
+        <item name="android:backgroundTint">@color/primaryColor</item>
+    </style>
+</resources>

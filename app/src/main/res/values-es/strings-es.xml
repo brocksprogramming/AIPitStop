@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aplicación de Brock 5</string>
+    <string name="loading">Cargando…</string>
+    <string name="no_internet_connection">¡Sin conexión a Internet!</string>
+    <string name="lbl_graphics_design">Diseño Gráfico</string>
+    <string name="lbl_ux_ui_designer">Diseñador/a UX/UI</string>
+    <string name="lbl_reviews">Reseñas</string>
+    <string name="msg_graphic_designe">Diseñador Gráfico para Renovación de Identidad de Marca</string>
+    <string name="lbl_budget2">Presupuesto:</string>
+    <string name="msg_in_search_of_a">En busca de un/a diseñador/a gráfico creativo para renovar nuestra identidad de marca, se requiere diseñar un logo fresco, pautas de marca y colaborar</string>
+    <string name="msg_244_freelancers">244 Freelancers disponibles</string>
+    <string name="msg_services_for_yo">Servicios para ti</string>
+    <string name="msg_got_skills_joi">¿Tienes habilidades? Únete como Freelancer</string>
+    <string name="lbl_budget_200">Presupuesto: $200</string>
+    <string name="lbl_johnny_ives">Johnny Ives</string>
+    <string name="msg_need_ui_designe">Necesito diseñador/a de UI para crear 12 pantallas</string>
+    <string name="lbl_home">Inicio</string>
+    <string name="lbl_222">222</string>
+    <string name="msg_search_for_a_fr">Buscar un freelancer</string>
+    <string name="lbl_543">543</string>
+    <string name="lbl_102">102</string>
+    <string name="lbl_description">Descripción</string>
+    <string name="lbl_ui_ux">UI/UX</string>
+    <string name="lbl_rate">Tarifa</string>
+    <string name="lbl_2002">200</string>
+    <string name="lbl_ui_designer">Diseñador/a de UI</string>
+    <string name="lbl_budget">Presupuesto: </string>
+    <string name="lbl_4_4">4.4</string>
+    <string name="lbl_32_hour">32$ / hora</string>
+    <string name="msg_search_for_a_jo">buscar un trabajo</string>
+    <string name="lbl_260">260$</string>
+    <string name="lbl_recently_posted">Publicado Recientemente</string>
+    <string name="msg_top_rated_freel">Freelancers mejor valorados</string>
+    <string name="lbl_4_9">4.9</string>
+    <string name="lbl_ux_designer2">Diseñador/a de UX</string>
+    <string name="lbl_140">140</string>
+    <string name="lbl_4_8">4.8</string>
+    <string name="lbl_log_in">Iniciar sesión</string>
+    <string name="lbl_40_hour">40$ / hora</string>
+    <string name="lbl_layout_design">Diseño de Layout</string>
+    <string name="lbl_edit">Editar</string>
+    <string name="lbl_4_2">4.2</string>
+    <string name="lbl_earnings">Ganancias</string>
+    <string name="msg_search_for_a_fr2">Buscar un freelancer, trabajo</string>
+    <string name="lbl_ciny_langs">Ciny Langs</string>
+    <string name="msg_stanley_cohen_g">stanley.cohen@gmail.com</string>
+    <string name="lbl_2_days">2 días</string>
+    <string name="lbl_profile">Perfil</string>
+    <string name="lbl_kim_turner">Kim Turner</string>
+    <string name="msg_590_freelancers">590 Freelancers disponibles</string>
+    <string name="msg_as_a_ux_designe">"Como diseñador/a de UX, me especializo en crear experiencias de usuario fluidas que se alinean con tu marca y resuenan con tu audiencia. Mis servicios abarcan investigación de usuarios completa, wireframing, prototipado y diseño de interfaces. Me centro en comprender comportamientos, puntos de dolor y preferencias de los usuarios para crear productos digitales intuitivos y atractivos. Ya sea mejorando interfaces existentes o creando nuevas desde cero, garantizo diseños centrados en el usuario, visualmente atractivos y optimizados para la usabilidad en dispositivos y plataformas."</string>
+    <string name="msg_brand_strategis">Estratega de Marca</string>
+    <string name="msg_youtube_thumbna">Diseñador de Miniaturas de Youtube</string>
+    <string name="msg_graphics_design">Diseñador Gráfico</string>
+    <string name="lbl_80">80</string>
+    <string name="lbl_brand_identity">Identidad de Marca</string>
+    <string name="msg_projects_comple">Proyectos completados</string>
+    <string name="lbl_1_week">1 semana</string>
+    <string name="lbl_45">45</string>
+    <string name="lbl_melvin_stevens">Melvin Stevens</string>
+    <string name="lbl_ux_researcher">Investigador/a de UX</string>
+    <string name="lbl_200">200$</string>
+    <string name="lbl_most_recent">Más Reciente</string>
+    <string name="lbl_figma">Figma</string>
+    <string name="lbl_444">444</string>
+    <string name="msg_design_a_user_i">Diseñar una interfaz de usuario para una aplicación de plataforma de trabajos freelance todo en uno. Esta aplicación debería permitir a los freelancers vender varios servicios, característica</string>
+    <string name="msg_posted_12_mins">Publicado hace 12 minutos</string>
+    <string name="lbl_photoshop">Photoshop</string>
+    <string name="lbl_sort">Ordenar</string>
+    <string name="profile_name">Jennifer Spade</string>
+    <string name="lbl_160">160</string>
+    <string name="lbl_view_all">Ver todo</string>
+    <string name="lbl_highest_paid">Mejor Pagado</string>
+    <string name="lbl_120">120</string>
+    <string name="lbl_15_hour">15$ / hora</string>
+    <string name="msg_youtube_thumbna2">Diseñador de Miniaturas de Youtube</string>
+    <string name="lbl_david_johns">David Johns</string>
+    <string name="lbl_alex_mac">Alex Mac</string>
+    <string name="msg_youtube_thumbna3">Miniatura de Youtube</string>
+    <string name="lbl_33">33</string>
+    <string name="lbl_settings">Configuración</string>
+    <string name="lbl_app_design">Diseño de Aplicación</string>
+    <string name="lbl_20_hour">20$ / hora</string>
+    <string name="lbl_discover">Descubrir</string>
+    <string name="lbl_budget_260">Presupuesto: $260</string>
+    <string name="msg_join_our_commun">Únete a Nuestra Comunidad de Freelancers</string>
+    <string name="lbl_150">150</string>
+    <string name="lbl_cindy_langs">Cindy Langs</string>
+    <string name="lbl_ux_designer">Diseñador/a de UX</string>
+    <string name="lbl_join_now">Únete Ahora</string>
+    <string name="lbl_45_hour">45$ / hora</string>
+    <!-- Content Descriptions -->
+    <string name="content_desc_primary_banner">"Imagen de banner principal"</string>
+    <string name="content_desc_navigate_forward">"Navegar hacia adelante"</string>
+    <string name="content_desc_settings">"Configuración"</string>
+    <string name="content_desc_profile_picture">"Foto de perfil"</string>
+    <string name="content_desc_notifications">"Notificaciones"</string>
+    <string name="content_desc_mobile_app">"Aplicación móvil"</string>
+    <string name="content_desc_announcements">"Anuncios"</string>
+    <string name="content_desc_home">"Inicio"</string>
+    <string name="content_desc_bookmark">"Marcador"</string>
+    <string name="content_desc_earnings">"Ganancias"</string>
+    <string name="content_desc_discover">"Descubrir"</string>
+    <!-- Labels and Texts -->
+    <string name="lbl_sign_up">"Registrarse"</string>
+    <string name="lbl_forgot_password">"¿Olvidaste la contraseña?"</string>
+    <string name="lbl_welcome">"¡Bienvenido!"</string>
+    <string name="msg_let_s_start_wit">"Comencemos creando tu cuenta."</string>
+    <string name="lbl_or_sign_in_with">"O iniciar sesión con"</string>
+    <!-- Content Descriptions -->
+    <string name="content_desc_close_button">"Cerrar"</string>
+    <string name="content_desc_social_icons">"Opciones de inicio de sesión en redes sociales"</string>
+    <string name="content_desc_arrow_left">"Retroceder"</string>
+    <string name="content_desc_group_image">"Imagen de fondo decorativa"</string>
+    <!-- Assuming these images are purely decorative or have specific actions tied to them -->
+    <!-- Adding content description string resources for accessibility -->
+    <string name="content_desc_image_rectangle">"Imagen decorativa"</string>
+    <string name="content_desc_image_forward">"Botón adelante"</string>
+    <string name="content_desc_image_settings">"Botón de configuración"</string>
+    <string name="content_desc_image_ellipse">"Imagen de perfil"</string>
+    <string name="content_desc_image_bellpin">"Campana de notificaciones"</string>
+    <string name="content_desc_image_mobile">"Icono de móvil"</string>
+    <string name="content_desc_image_megaphone">"Megáfono de anuncios"</string>
+    <string name="content_desc_image_home">"Icono de inicio"</string>
+    <string name="content_desc_image_bookmark">"Icono de marcador"</string>
+    <string name="content_desc_image_clock">"Icono de reloj"</string>
+    <string name="content_desc_image_thumbsup">"Icono de pulgar hacia arriba"</string>
+    <string name="content_desc_image_star">"Icono de estrella"</string>
+    <string name="lbl_mimi_headline">Titular de Mimi</string>
+    <string name="lbl_download">Descargar</string>
+    <string name="lbl_favourite">Favorito</string>
+    <string name="lbl_preferences">Preferencias</string>
+    <string name="lbl_treading">Tendencias</string>
+    <string name="lbl_content">Contenido</string>
+    <string name="lbl_language">Idioma</string>
+    <string name="msg_only_download_v">Solo descargar vía Wifi</string>
+    <string name="lbl_darkmode">Modo Oscuro</string>
+    <string name="lbl_popular">Popular</string>
+    <string name="lbl_today">Hoy</string>
+    <string name="lbl_change_picture">Cambiar Imagen</string>
+    <string name="lbl_email">Correo Electrónico</string>
+    <string name="lbl_evftbyvvcd">evFTbyVVCd</string>
+    <string name="msg_yanchui_gmail_c">yanchui@gmail.com</string>
+    <string name="lbl_username">Nombre de Usuario</string>
+    <string name="lbl_edit_profile">Editar Perfil</string>
+    <string name="lbl_phone_number">Número de Teléfono</string>
+    <string name="lbl_14987889999">+14987889999</string>
+    <string name="lbl_password">Contraseña</string>
+    <string name="lbl_yanchui">yANCHUI</string>
+    <string name="lbl_update">Actualizar</string>
+    <!-- Chat strings -->
+    <string name="lbl_martina_wolna">Martina Wolna</string>
+    <string name="lbl_08_12">08:12</string>
+    <string name="msg_this_is_our_new">Esta es nuestra nueva gerente, Se unirá al chat. Su nombre es Ola.</string>
+    <string name="lbl_08_43">08:43</string>
+    <string name="msg_at_out_office_3">En nuestra oficina 3 personas están infectadas. Trabajamos desde casa.</string>
+    <string name="msg_all_good_here">Todo bien aquí. Nos lavamos las manos y nos quedamos en casa.</string>
+    <string name="msg_hello_everybody">¡Hola a todos! Soy Ola.</string>
+    <string name="lbl_hi_ola">¡Hola Ola!</string>
+    <string name="msg_i_am_in_a_proce">Estoy en proceso de diseñar algunos. ¿Cuándo los necesitas?</string>
+    <string name="msg_anybody_affecte">¿Alguien afectado por el coronavirus?</string>
+    <string name="lbl_write">Escribir</string>
+    <string name="lbl_marissa_joined">Marissa se unió.</string>
+    <string name="msg_i_commented_on">Comenté en Figma, quiero agregar algunos iconos elegantes. ¿Tienes algún conjunto de iconos?</string>
+    <string name="msg_i_am_almost_fin">Casi termino. Por favor, dame tu correo electrónico, los comprimiré y te los enviaré tan pronto como termine.</string>
+    <string name="msg_hello_hw_are_y">Hola, ¿cómo estás? Este es nuestro chat de equipo, puedes escribir aquí sobre tus proyectos. Escuché que tienes experiencia en marketing, me gustaría saber más. Necesitamos enfocarnos más en promocionar nuestros productos.</string>
+    <string name="lbl_next_month">¿El próximo mes?</string>
+    <string name="msg_maciej_kowalski">maciej.kowalski@email.com</string>
+    <string name="chat_date">3 MAR 13:34</string>
+    <string name="lbl">\?</string>
+    <string name="lbl_maciej_kowalski">Maciej Kowalski</string>
+    <string name="lbl_1_feb_12_00">1 FEB 12:00</string>
+    <string name="msg_please_enter_valid_email">Por favor, introduce un correo electrónico válido</string>
+    <string name="msg_this_contact_has_no_phone_nu">Este contacto no tiene número de teléfono</string>
+    <string name="msg_camera_storage_permission">Esta aplicación necesita permiso\n1.Permiso de cámara para capturar la imagen.\n2.Permiso de acceso al almacenamiento para guardar la imagen capturada.</string>
+    <string name="lbl_camera">Cámara</string>
+    <string name="lbl_gallery">Galería</string>
+    <!-- Group chat -->
+    <string name="chat_send_button">Botón de envío de chat</string>
+    <string name="chat_camera_button">Botón de cámara de chat</string>
+    <string name="chat_group">Grupo</string>
+    <string name="chat_button_close">Botón de cerrar</string>
+    <string name="chat_move_context_down">Mover el contexto del chat hacia abajo</string>
+    <!-- Payment gateway -->
+    <string name="lbl_developed_by">Desarrollado por</string>
+    <string name="msg_credit_or_debit">Tarjeta de crédito o débito</string>
+    <string name="msg_select_payment">Selecciona método de pago</string>
+    <!-- Mostly add gig strings -->
+    <string name="lbl_register">Registrar</string>
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="lbl_gig_title">Título del Gig</string>
+    <string name="lbl_gig_description">Descripción del Gig\n</string>
+    <string name="lbl_estimated_completion">Finalización Estimada del Gig</string>
+    <string name="lbl_rate_per_hour">Tarifa por Hora del Gig</string>
+    <string name="lbl_submit_gig">Enviar Gig</string>
+    <string name="right_freelancer">Encuentra un freelancer</string>
+    <string name="chat">Chat</string>
+    <string name="top_free_lancers">Los Mejores Freelancers</string>
+    <string name="gigs">Gigs</string>
+    <string name="left_arrow">Flecha Izquierda</string>
+    <string name="send_reset_link">Enviar enlace de restablecimiento</string>
+    <string name="enter_your_email">Ingresa tu correo electrónico</string>
+    <string name="aipitstop_icon">Icono de AIPitStop</string>
+    <string name="aipitstop">AIPitStop</string>
+    <string name="first_credit"><![CDATA[Iniciar sesión y Registrarse | Diseño de plantillas UI/UX por Lena está licenciado bajo CC BY 4.0. Fuente: https://www.figma.com/community/file/1294962580557443063.]]></string>
+    <string name="second_credit">"Aplicación de plataforma de trabajos independientes" por Aftab Ahmed está licenciada bajo CC BY 4.0. Fuente: https://www.figma.com/community/file/1321086150639532987.</string>
+    <string name="third_credit">"💬Kit de interfaz de usuario de la aplicación de chat" por Martina está licenciado bajo CC BY 4.0. Fuente: https://www.figma.com/community/file/837004516127885517.</string>
+    <string name="fourth_credit">"Editar perfil" por Rohit Thakur está licenciado bajo CC BY 4.0. Fuente: https://www.figma.com/community/file/1080812215927625765.</string>
+    <string name="fifth_credit">"Paquete de iconos gratuitos con más de 1700 iconos" por Leonid Tsvetkov está licenciado bajo CC BY 4.0. Fuente: https://www.figma.com/community/file/886554014393250663.</string>
+    <string name="fastest">Más rápido</string>
+    <string name="sort_field">Ordenar campo</string>
+    <string name="quality">Calidad</string>
+    <string name="due">Vencimiento</string>
+    <string name="front_end">Front-end</string>
+    <string name="back_end">Back-end</string>
+    <string name="ui">UI</string>
+    <string name="ux">UX</string>
+    <string name="category">Categoría</string>
+    <string name="profile_picture">Foto de perfil</string>
+    <string name="notifications">Notificaciones</string>
+    <string name="spinner">Selector</string>
+    <string name="mobile_app">Aplicación móvil</string>
+    <string name="navigation_menu">Menú de navegación</string>
+    <!-- Spinner arrays -->
+    <!-- Navigation spinner items -->
+    <string-array name="spinner_nav_items">
+    <item></item>
+    <item>Inicio</item>
+    <item>Agregar trabajo</item>
+    <item>Perfil</item>
+    <item>Ver freelancers</item>
+    </string-array>
+    <string-array name="home_spinner_nav_items">
+        <item></item>
+        <item>Descubrir</item>
+        <item>Agregar trabajo</item>
+        <item>Perfil</item>
+        <item>Ver freelancers</item>
+    </string-array>
+
+</resources>

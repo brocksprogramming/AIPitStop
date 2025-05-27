@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Copyright Brock Lynch 2023-2024
+
+    This file is part of AIPitStop.
+
+    AIPitStop is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+    AIPitStop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License along with AIPitStop. If not, see <https://www.gnu.org/licenses/>.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+    <FrameLayout android:id="@+id/frameTwo"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent" style="@style/groupStyleamber_100">
+        <LinearLayout android:id="@+id/linearColumnsettings"
+            android:layout_gravity="center"
+            android:layout_height="match_parent"
+            android:layout_marginBottom="@dimen/_40pxv"
+            android:layout_marginEnd="@dimen/_20pxh"
+            android:layout_marginStart="@dimen/_25pxh"
+            android:layout_marginTop="@dimen/_40pxv"
+            android:layout_width="match_parent" android:orientation="vertical">
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbarToolbar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_10pxh"
+                android:layout_marginEnd="@dimen/_10pxh"
+                android:gravity="center_horizontal"
+                app:contentInsetStart="0dp">
+
+                <LinearLayout
+                    android:id="@+id/linearRowmartinawolna"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:forceHasOverlappingRendering="false"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:id="@+id/linearRowsettings"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_1pxv"
+                        android:layout_weight="0.45"
+                        android:orientation="horizontal">
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="@dimen/_49pxh"
+                            android:layout_height="@dimen/_49pxh"
+                            app:cardCornerRadius="50dp">
+                        <ImageView
+                            android:id="@+id/btnSettings"
+                            style="@style/Widget.AppCompat.ImageButton"
+                            android:layout_width="@dimen/_45pxh"
+                            android:layout_height="@dimen/_45pxh"
+                            android:background="@drawable/aipitstopicon"
+                            android:contentDescription="@string/content_desc_settings"
+                            android:paddingHorizontal="@dimen/_8pxh"
+                            android:paddingVertical="@dimen/_8pxv"
+                            android:scaleType="fitCenter"
+                            android:src="@drawable/img_settings_white_a700" />
+                        </androidx.cardview.widget.CardView>
+                        <ImageView
+                            android:id="@+id/imageImage"
+                            android:layout_width="match_parent"
+                            android:layout_height="100dp"
+                            android:layout_marginBottom="@dimen/_1pxv"
+                            android:forceHasOverlappingRendering="false"
+                            android:scaleType="centerCrop"
+                            tools:ignore="ContentDescription"
+                            tools:src="@drawable/img_image" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/linearColumnmartinawolna"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/_1pxv"
+                        android:layout_weight="0.55"
+                        android:gravity="end"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/txtReceiverName"
+                            style="@style/txtRobotoregular15"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_10pxh"
+                            android:ellipsize="end"
+                            android:letterSpacing="0.05"
+                            android:singleLine="true"
+                            android:textSize="14sp"
+                            tools:text="@string/lbl_martina_wolna" />
+
+                        <TextView
+                            android:id="@+id/txtSenderName"
+                            style="@style/txtRobotoregular15"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_8pxv"
+                            android:ellipsize="end"
+                            android:gravity="start"
+                            android:letterSpacing="0.05"
+                            android:singleLine="true"
+                            android:textSize="14sp"
+                            tools:text="@string/lbl_maciej_kowalski" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.appcompat.widget.Toolbar>
+
+            <LinearLayout android:gravity="center_horizontal"
+                android:id="@+id/linearColumnicommentedon"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_10pxh"
+                android:layout_marginStart="@dimen/_10pxh"
+                android:layout_marginTop="@dimen/_11pxv"
+                android:layout_width="match_parent"
+                android:orientation="vertical" style="@style/groupStyleblue_100cornerRadius">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/rectangle_bg_amber_100"
+                    tools:listitem="@layout/row_chat_receiver" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal"
+                android:id="@+id/linearColumniaminaproce"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_15pxh"
+                android:layout_marginStart="@dimen/_15pxh"
+                android:layout_marginTop="@dimen/_10pxv"
+                android:layout_width="wrap_content"
+                android:orientation="vertical" style="@style/groupStyleblue_100cornerRadius"/>
+
+            <LinearLayout
+                android:id="@+id/linearRowcamera"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/linearRowwrite"
+                    style="@style/groupStyleblue_100_3fcornerRadius"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.87"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/editTextChatMessage"
+                        style="@style/txtHelvetica14_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_15pxh"
+                        android:layout_marginTop="@dimen/_11pxv"
+                        android:layout_marginBottom="@dimen/_11pxv"
+                        android:layout_weight="0.48"
+                        android:ellipsize="none"
+                        android:letterSpacing="0.05"
+                        android:singleLine="true"
+                        android:textSize="14sp"
+                        android:theme="@style/EditTextStyle"
+                        tools:text="@string/lbl_write" />
+
+                    <FrameLayout
+                        android:id="@+id/btnSend"
+                        style="@style/groupStyleblue_2"
+                        android:layout_width="@dimen/_40pxh"
+                        android:layout_height="@dimen/_40pxv"
+                        android:layout_gravity="center">
+
+                        <ImageView
+                            android:id="@+id/imageContrast"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_marginStart="@dimen/_12pxh"
+                            android:layout_marginTop="@dimen/_11pxv"
+                            android:layout_marginEnd="@dimen/_12pxh"
+                            android:layout_marginBottom="@dimen/_11pxv"
+                            android:scaleType="fitXY"
+                            android:src="@drawable/img_contrast"
+                            tools:ignore="ContentDescription"
+                            tools:src="@drawable/img_contrast" />
+                    </FrameLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnGigCompleted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mark_gig_as_completed" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/backArrowChat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/back_arrow_for_chat"
+            app:srcCompat="@drawable/img_arrowleft_gray_903" />
+    </FrameLayout>
+    </ScrollView>
+</LinearLayout>

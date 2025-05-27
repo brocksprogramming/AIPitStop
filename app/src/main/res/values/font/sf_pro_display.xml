@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<font-family xmlns:app="http://www.w3.org/1999/xhtml">
+    <font app:font="@font/sfprodisplayregular" app:fontWeight="400"></font>
+    <font app:font="@font/sfprodisplaybold" app:fontWeight="700"></font>
+</font-family>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <data/>
+    <LinearLayout android:id="@+id/linearColumnrectanglefourSix"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:orientation="vertical" style="@style/groupStylewhite_6">
+        <FrameLayout android:id="@+id/frameStackrectanglefourSix"
+            android:layout_gravity="start"
+            android:layout_height="@dimen/_92pxv" android:layout_width="@dimen/_121pxh">
+            <ImageView android:id="@+id/imageRectangleFourSix"
+                android:layout_gravity="start"
+                android:layout_height="@dimen/_92pxh"
+                android:layout_width="@dimen/_121pxh"
+                android:scaleType="fitXY"
+                imageRes="@{@drawable/img_rectangle4_2}"
+                tools:ignore="ContentDescription" tools:src="@drawable/img_rectangle4_2"/>
+            <LinearLayout android:id="@+id/linearRowfortyfour"
+                android:layout_gravity="bottom|start"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/_4pxv"
+                android:layout_marginEnd="@dimen/_10pxh"
+                android:layout_marginStart="@dimen/_4pxh"
+                android:layout_marginTop="@dimen/_10pxv"
+                android:layout_width="wrap_content"
+                android:orientation="horizontal" style="@style/groupStylewhite_A700_cccornerRadius">
+                <TextView android:ellipsize="end"
+                    android:id="@+id/txtFortyFourTwo"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/_1pxv"
+                    android:layout_marginStart="@dimen/_4pxh"
+                    android:layout_marginTop="@dimen/_2pxv"
+                    android:layout_weight="0.58"
+                    android:layout_width="0dp"
+                    android:lineSpacingExtra="@dimen/_2pxh"
+                    android:singleLine="true"
+                    android:text="@string/lbl_4_4"
+                    style="@style/txtRalewayregular10" tools:text="@string/lbl_4_4"/>
+                <ImageView android:id="@+id/imageVectorTwelve"
+                    android:layout_height="@dimen/_9pxh"
+                    android:layout_marginBottom="@dimen/_2pxv"
+                    android:layout_marginEnd="@dimen/_4pxh"
+                    android:layout_marginStart="@dimen/_5pxh"
+                    android:layout_marginTop="@dimen/_3pxv"
+                    android:layout_width="@dimen/_9pxh"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/img_vector_9x9"
+                    tools:ignore="ContentDescription" tools:src="@drawable/img_vector_9x9"/>
+            </LinearLayout>
+        </FrameLayout>
+        <TextView android:ellipsize="end" android:gravity="start"
+            android:id="@+id/txtDavidJohnsOne"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_12pxh"
+            android:layout_marginStart="@dimen/_12pxh"
+            android:layout_marginTop="@dimen/_9pxv"
+            android:layout_width="match_parent"
+            android:lineSpacingExtra="@dimen/_3pxh"
+            android:singleLine="true"
+            android:text="@string/lbl_david_johns"
+            style="@style/txtRalewaybold14" tools:text="@string/lbl_david_johns"/>
+        <TextView android:ellipsize="end"
+            android:id="@+id/txtUXdesignerTwo"
+            android:layout_gravity="start"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_12pxh"
+            android:layout_marginStart="@dimen/_12pxh"
+            android:layout_marginTop="@dimen/_1pxv"
+            android:layout_width="wrap_content"
+            android:lineSpacingExtra="@dimen/_2pxh"
+            android:singleLine="true"
+            android:text="@string/lbl_ux_designer"
+            style="@style/txtRalewayromanmedium10" tools:text="@string/lbl_ux_designer"/>
+    </LinearLayout>
+</layout>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/chatReceiver"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/rectangle_bg_amber_100"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/txtReceiverMessage"
+        style="@style/btnSolidRounded"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:layout_marginStart="@dimen/_10pxh"
+        android:layout_marginTop="@dimen/_10pxv"
+        android:layout_marginEnd="@dimen/_10pxh"
+        android:gravity="center"
+        android:letterSpacing="0.05"
+        android:paddingStart="@dimen/_14pxh"
+        android:paddingTop="@dimen/_12pxv"
+        android:paddingEnd="@dimen/_17pxh"
+        android:paddingBottom="@dimen/_12pxv"
+        android:singleLine="true"
+        android:text="@string/lbl_next_month"
+        android:textAllCaps="false"
+        tools:text="@string/lbl_next_month" />
+
+    <TextView
+        android:id="@+id/chatReceiverName"
+        style="@style/txtRobotolight13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8pxv"
+        android:layout_marginEnd="@dimen/_15pxh"
+        android:layout_marginBottom="@dimen/_7pxv"
+        android:gravity="center_horizontal"
+        android:letterSpacing="0.05"
+        android:text="Bob Hen"
+        android:textAlignment="textStart"
+        android:textSize="14sp"
+        android:textStyle="italic" />
+
+    <TextView
+        android:id="@+id/dateReceiver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Date"
+        android:text="January, 15th"
+        android:textColor="#000000" />
+
+    <ImageView
+        android:id="@+id/receiverImage"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:forceHasOverlappingRendering="false"
+        android:scaleType="centerCrop"
+        tools:ignore="ContentDescription"
+        tools:src="@drawable/img_image" />
+
+</LinearLayout>

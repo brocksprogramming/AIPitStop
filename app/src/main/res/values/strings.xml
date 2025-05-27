@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<resources>
+    <string name="app_name" translatable="false">brock_s_application5</string>
+    <string name="loading" translatable="false">Loading…</string>
+    <string name="no_internet_connection" translatable="false">No internet connection!</string>
+    <string name="lbl_graphics_design" translatable="false">Graphics Design</string>
+    <string name="lbl_ux_ui_designer" translatable="false">UX/UI designer</string>
+    <string name="lbl_reviews" translatable="false">Reviews</string>
+    <string name="msg_graphic_designe" translatable="false">Graphic Designer for Brand Identity Revamp</string>
+    <string name="lbl_budget2" translatable="false">Budget:</string>
+    <string name="msg_in_search_of_a" translatable="false">In search of a creative graphic designer to revamp our  brand identity requires designing a fresh logo. bran guidelines, and collab</string>
+    <string name="msg_244_freelancers" translatable="false">244 Freelancers available</string>
+    <string name="msg_services_for_yo" translatable="false">Services for you</string>
+    <string name="msg_got_skills_joi" translatable="false">Got Skills? Join as a Freelancer</string>
+    <string name="lbl_budget_200" translatable="false">Budget: $200</string>
+    <string name="lbl_johnny_ives" translatable="false">Johnny Ives</string>
+    <string name="msg_need_ui_designe" translatable="false">Need UI designer to create 12  Screens</string>
+    <string name="lbl_home" translatable="false">Home</string>
+    <string name="lbl_222" translatable="false">222</string>
+    <string name="msg_search_for_a_fr" translatable="false">Search for a freelancer</string>
+    <string name="lbl_543" translatable="false">543</string>
+    <string name="lbl_102" translatable="false">102</string>
+    <string name="lbl_description" translatable="false">Description</string>
+    <string name="lbl_ui_ux" translatable="false">UI/UX</string>
+    <string name="lbl_rate" translatable="false">Rate</string>
+    <string name="lbl_2002" translatable="false">200</string>
+    <string name="lbl_ui_designer" translatable="false">UI designer</string>
+    <string name="lbl_budget" translatable="false">Budget: </string>
+    <string name="lbl_4_4" translatable="false">4.4</string>
+    <string name="lbl_32_hour" translatable="false">32$ / hour</string>
+    <string name="msg_search_for_a_jo" translatable="false">search for a job</string>
+    <string name="lbl_260" translatable="false"> $260</string>
+    <string name="lbl_recently_posted" translatable="false">Recently Posted</string>
+    <string name="msg_top_rated_freel" translatable="false">Top-rated freelancers</string>
+    <string name="lbl_4_9" translatable="false">4.9</string>
+    <string name="lbl_ux_designer2" translatable="false">UX Designer </string>
+    <string name="lbl_140" translatable="false">140</string>
+    <string name="lbl_4_8" translatable="false">4.8</string>
+    <string name="lbl_40_hour" translatable="false">40$ / hour</string>
+    <string name="lbl_layout_design" translatable="false">Layout Design</string>
+    <string name="lbl_edit" translatable="false">Edit</string>
+    <string name="lbl_4_2" translatable="false">4.2</string>
+    <string name="lbl_earnings" translatable="false">Earnings</string>
+    <string name="msg_search_for_a_fr2" translatable="false">Search for a freelancer, job</string>
+    <string name="lbl_ciny_langs" translatable="false">Ciny Langs</string>
+    <string name="msg_stanley_cohen_g" translatable="false">stanley.cohen@gmail.com</string>
+    <string name="lbl_2_days" translatable="false">2 days</string>
+    <string name="lbl_profile" translatable="false">Profile</string>
+    <string name="lbl_kim_turner" translatable="false">Kim Turner</string>
+    <string name="msg_590_freelancers" translatable="false">590 Freelancers available</string>
+    <string name="msg_as_a_ux_designe" translatable="false">"As a UX designer, I specialize in crafting seamless user experiences that align with your brand and resonate with your audience. My services encompass comprehensive user research, wireframing, prototyping, and interface design. I focus on understanding user behaviors, pain points, and preferences to create intuitive and engaging digital products. Whether it's improving existing interfaces or creating new ones from scratch, I ensure designs that are user-centric, visually appealing, and optimized for usability across devices and platforms"</string>
+    <string name="msg_brand_strategis" translatable="false">Brand Strategist</string>
+    <string name="msg_youtube_thumbna" translatable="false">Youtube Thumbnail designer</string>
+    <string name="msg_graphics_design" translatable="false">Graphics designer</string>
+    <string name="lbl_80" translatable="false">80</string>
+    <string name="lbl_brand_identity" translatable="false">Brand Identity</string>
+    <string name="msg_projects_comple" translatable="false">Projects completed</string>
+    <string name="lbl_1_week" translatable="false">1 week</string>
+    <string name="lbl_45" translatable="false">45</string>
+    <string name="lbl_melvin_stevens" translatable="false">Melvin Stevens</string>
+    <string name="lbl_ux_researcher" translatable="false">UX Researcher</string>
+    <string name="lbl_200" translatable="false">$200</string>
+    <string name="lbl_most_recent" translatable="false">Most Recent</string>
+    <string name="lbl_figma" translatable="false">Figma</string>
+    <string name="lbl_444" translatable="false">444</string>
+    <string name="msg_design_a_user_i" translatable="false">Design a user interface for an all-encompassing freelance gig platform app. This app should enable freelancers to sell various services, feat</string>
+    <string name="msg_posted_12_mins" translatable="false">Posted 12 mins ago</string>
+    <string name="lbl_photoshop" translatable="false">Photoshop</string>
+    <string name="lbl_sort" translatable="false">Sort</string>
+    <string name="profile_name" translatable="false">Profile Name</string>
+    <string name="lbl_160" translatable="false">160</string>
+    <string name="lbl_view_all" translatable="false">View all</string>
+    <string name="lbl_highest_paid" translatable="false">Highest paid</string>
+    <string name="lbl_120" translatable="false">120</string>
+    <string name="lbl_15_hour" translatable="false">15$ / hour</string>
+    <string name="msg_youtube_thumbna2" translatable="false">Youtube Thumbnail Designer</string>
+    <string name="lbl_david_johns" translatable="false">David Johns</string>
+    <string name="lbl_alex_mac" translatable="false">Alex Mac</string>
+    <string name="msg_youtube_thumbna3" translatable="false">Youtube Thumbnail </string>
+    <string name="lbl_33" translatable="false">33</string>
+    <string name="lbl_settings" translatable="false">Settings</string>
+    <string name="lbl_app_design" translatable="false">App design</string>
+    <string name="lbl_20_hour" translatable="false">20$ / hour</string>
+    <string name="lbl_discover" translatable="false">Discover</string>
+    <string name="lbl_budget_260" translatable="false">Budget: $260</string>
+    <string name="msg_join_our_commun" translatable="false">Join Our Community of Freelancers </string>
+    <string name="lbl_150" translatable="false">150</string>
+    <string name="lbl_cindy_langs" translatable="false">Cindy Langs</string>
+    <string name="lbl_ux_designer" translatable="false">UX designer</string>
+    <string name="lbl_join_now" translatable="false">Join Now</string>
+    <string name="lbl_45_hour" translatable="false">45$ / hour</string>
+    <!-- Content Descriptions -->
+    <string name="content_desc_primary_banner" translatable="false">"Primary banner image"</string>
+    <string name="content_desc_navigate_forward" translatable="false">"Navigate forward"</string>
+    <string name="content_desc_settings" translatable="false">"Settings"</string>
+    <string name="content_desc_profile_picture" translatable="false">"Profile picture"</string>
+    <string name="content_desc_notifications" translatable="false">"Notifications"</string>
+    <string name="content_desc_mobile_app" translatable="false">"Mobile app"</string>
+    <string name="content_desc_announcements" translatable="false">"Announcements"</string>
+    <string name="content_desc_home" translatable="false">"Home"</string>
+    <string name="content_desc_bookmark" translatable="false">"Bookmark"</string>
+    <string name="content_desc_earnings" translatable="false">"Earnings"</string>
+    <string name="content_desc_discover" translatable="false">"Discover"</string>
+    <!-- Labels and Texts -->
+    <string name="lbl_sign_up" translatable="false">"Sign Up"</string>
+    <string name="lbl_forgot_password" translatable="false">"Forgot Password?"</string>
+    <string name="lbl_welcome" translatable="false">"Welcome!"</string>
+    <string name="msg_let_s_start_wit" translatable="false">"Let's start with creating your account."</string>
+    <string name="lbl" translatable="false">"One"</string> <!-- Placeholder, you might need to replace it with an actual label -->
+    <string name="lbl_email" translatable="false">"Email"</string>
+    <string name="lbl_password" translatable="false">"Password"</string>
+    <string name="lbl_log_in" translatable="false">"Log In"</string>
+    <string name="lbl_or_sign_in_with" translatable="false">"Or sign in with"</string>
+
+    <!-- Content Descriptions -->
+    <string name="content_desc_close_button" translatable="false">"Close"</string>
+    <string name="content_desc_social_icons" translatable="false">"Social media login options"</string>
+    <string name="content_desc_arrow_left" translatable="false">"Go back"</string>
+    <string name="content_desc_group_image" translatable="false">"Decorative background image"</string>
+
+    <!-- Assuming these images are purely decorative or have specific actions tied to them -->
+    <!-- Adding content description string resources for accessibility -->
+    <string name="content_desc_image_rectangle" translatable="false">"Decorative image"</string>
+    <string name="content_desc_image_forward" translatable="false">"Forward button"</string>
+    <string name="content_desc_image_settings" translatable="false">"Settings button"</string>
+    <string name="content_desc_image_ellipse" translatable="false">"Profile image"</string>
+    <string name="content_desc_image_bellpin" translatable="false">"Notifications bell"</string>
+    <string name="content_desc_image_mobile" translatable="false">"Mobile icon"</string>
+    <string name="content_desc_image_megaphone" translatable="false">"Announcements megaphone"</string>
+    <string name="content_desc_image_home" translatable="false">"Home icon"</string>
+    <string name="content_desc_image_bookmark" translatable="false">"Bookmark icon"</string>
+    <string name="content_desc_image_clock" translatable="false">"Clock icon"</string>
+    <string name="content_desc_image_thumbsup" translatable="false">"Thumbs up icon"</string>
+    <string name="content_desc_image_star" translatable="false">"Star icon"</string>
+    <string name="lbl_mimi_headline" translatable="false">Mimi Headline</string>
+    <string name="lbl_download" translatable="false">Download</string>
+    <string name="lbl_favourite" translatable="false">Favourite</string>
+    <string name="lbl_preferences" translatable="false">Preferences</string>
+    <string name="lbl_treading" translatable="false">Treading</string>
+    <string name="lbl_content" translatable="false">Content</string>
+    <string name="lbl_language" translatable="false">Language</string>
+    <string name="msg_only_download_v" translatable="false">Only Download via Wifi</string>
+    <string name="lbl_darkmode" translatable="false">Darkmode</string>
+    <string name="lbl_popular" translatable="false">Popular</string>
+    <string name="lbl_today" translatable="false">Today</string>
+    <string name="lbl_change_picture" translatable="false">Change Picture</string>
+    <string name="lbl_evftbyvvcd" translatable="false">evFTbyVVCd</string>
+    <string name="msg_yanchui_gmail_c" translatable="false">yanchui@gmail.com</string>
+    <string name="lbl_username" translatable="false">Username</string>
+    <string name="lbl_edit_profile" translatable="false">Edit Profile</string>
+    <string name="lbl_phone_number" translatable="false">Phone Number</string>
+    <string name="lbl_14987889999" translatable="false">+14987889999</string>
+    <string name="lbl_yanchui" translatable="false">yANCHUI</string>
+    <string name="lbl_update" translatable="false">Update</string>
+    <!-- Chat strings -->
+    <string name="lbl_martina_wolna" translatable="false">Martina Wolna</string>
+    <string name="lbl_08_12" translatable="false">08:12</string>
+    <string name="msg_this_is_our_new" translatable="false">This is our new manager, She will join chat. Her name is Ola.</string>
+    <string name="lbl_08_43" translatable="false">08:43</string>
+    <string name="msg_at_out_office_3" translatable="false">At out office 3 ppl are infected. We work from home.</string>
+    <string name="msg_all_good_here" translatable="false">All good here. We wash hands and stay home.</string>
+    <string name="msg_hello_everybody" translatable="false">Hello everybody! I\u2019m Ola.</string>
+    <string name="lbl_hi_ola" translatable="false">Hi Ola!</string>
+    <string name="msg_i_am_in_a_proce" translatable="false">I am in a process of designing some. When do you need them?</string>
+    <string name="msg_anybody_affecte" translatable="false">Anybody affected by coronavirus?</string>
+    <string name="lbl_write" translatable="false">Write</string>
+    <string name="lbl_marissa_joined" translatable="false">Marissa joined.</string>
+    <string name="msg_i_commented_on" translatable="false">I commented on Figma, I want to add some fancy icons. Do you have any icon set?</string>
+    <string name="msg_i_am_almost_fin" translatable="false">I am almost finish. Please give me your email, I will ZIP them and send you as son as im finish.</string>
+    <string name="msg_hello_hw_are_y" translatable="false">Hello, hw are you? This is out ream chat, you can write here about your projects. I heared you have experience in marketing, I would like to hear more about it. We need to focuse more on promoting our products.</string>
+    <string name="lbl_next_month" translatable="false">Next month?</string>
+    <string name="msg_maciej_kowalski" translatable="false">maciej.kowalski@email.com</string>
+    <string name="chat_date" translatable="false">3 MAR 13:34</string>
+
+    <string name="lbl_maciej_kowalski" translatable="false">Maciej Kowalski</string>
+    <string name="lbl_1_feb_12_00" translatable="false">1 FEB 12:00</string>
+    <string name="msg_please_enter_valid_email" translatable="false">Please enter valid email</string>
+    <string name="msg_this_contact_has_no_phone_nu" translatable="false">This contact has no phone number</string>
+    <string name="msg_camera_storage_permission" translatable="false">This Application need permission\n1.Camera permission to capture the image.\n2.Storage Access permission to save the captured image.</string>
+    <string name="lbl_camera" translatable="false">Camera</string>
+    <string name="lbl_gallery" translatable="false">Gallery</string>
+    <!-- Group chat -->
+    <string name="chat_send_button" translatable="false">Chat Send Button</string>
+    <string name="chat_camera_button" translatable="false">Chat Camera Button</string>
+    <string name="chat_group" translatable="false">Group</string>
+    <string name="chat_button_close" translatable="false">Close Button</string>
+    <string name="chat_move_context_down" translatable="false">Move Chat Context Down</string>
+    <!-- Payment gateway -->
+    <string name="lbl_developed_by" translatable="false">Developed by</string>
+    <string name="msg_credit_or_debit" translatable="false">Credit or debit card</string>
+    <string name="msg_select_payment" translatable="false">Select payment method</string>
+    <!-- Register -->
+    <string name="lbl_register" translatable="false">Register</string>
+    <string name="email" translatable="false">Email</string>
+    <string name="password" translatable="false">Password</string>
+    <string name="login" translatable="false">Login</string>
+    <string name="lbl_gig_title">Gig Title</string>
+    <string name="lbl_gig_description">Gig Description\n</string>
+    <string name="lbl_estimated_completion">Gig Estimated Completion (in days)</string>
+    <string name="lbl_rate_per_hour">Gig Rate Per Hour (in dollars)</string>
+    <string name="lbl_submit_gig">Submit Gig</string>
+    <string name="right_freelancer">Find a freelancer</string>
+    <string name="chat">Chat</string>
+    <string name="top_free_lancers">Top Freelancers</string>
+    <string name="gigs">Gigs</string>
+    <string name="left_arrow">Left arrow</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="aipitstop_icon">AIPitStop Icon</string>
+    <string name="aipitstop">AIPitStop</string>
+    <string name="first_credit"><![CDATA[Sign In & Sign Up | Templates UI/UX Design by Lena is licensed under CC BY 4.0. Source: https://www.figma.com/community/file/1294962580557443063.]]></string>
+    <string name="second_credit">\"Freelance gig platform app\" by Aftab Ahmed is licensed under CC BY 4.0. Source: https://www.figma.com/community/file/1321086150639532987.</string>
+    <string name="third_credit">\"💬chat app UI kit\" by Martina is licensed under CC BY 4.0. Source: https://www.figma.com/community/file/837004516127885517.</string>
+    <string name="fourth_credit">\"Profile Edit\" by Rohit Thakur is licensed under CC BY 4.0. Source: https://www.figma.com/community/file/1080812215927625765.</string>
+    <string name="fifth_credit">\"Free Icon Pack 1700+ icons\" by Leonid Tsvetkov is licensed under CC BY 4.0. Source: https://www.figma.com/community/file/886554014393250663.</string>
+    <string name="fastest">Fastest</string>
+    <string name="sort_field">sort field</string>
+    <string name="quality">Quality</string>
+    <string name="due">Due</string>
+    <string name="front_end">Front-end</string>
+    <string name="back_end">Back-end</string>
+    <string name="ui">UI</string>
+    <string name="ux">UX</string>
+    <string name="category">Category</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="notifications">Notifications</string>
+    <string name="spinner">Spinner</string>
+    <string name="mobile_app">Mobile App</string>
+    <string name="navigation_menu">Navigation Menu</string>
+    <!-- Spinner category items -->
+    <string-array name="spinner_items">
+        <item>All Categories</item>
+        <item>Front-end</item>
+        <item>Back-end</item>
+        <item>UI</item>
+        <item>Python</item>
+        <item>Machine Learning</item>
+        <item>Javascript</item>
+        <item>PHP</item>
+        <item>HTML</item>
+        <item>CSS</item>
+        <item>Kotlin</item>
+        <item>Java</item>
+        <item>Ruby</item>
+        <item>Rust</item>
+        <item>Go</item>
+        <item>Web Assembly</item>
+        <item>Web Development</item>
+        <item>Computer Science</item>
+        <item>General Programming</item>
+    </string-array>
+    <!-- Navigation spinner items -->
+    <string-array name="spinner_nav_items">
+        <item></item>
+        <item>Add Gig</item>
+        <item>Profile</item>
+        <item>View Freelancers</item>
+        <item>ChatGPT</item>
+    </string-array>
+    <!-- API Keys -->
+    <string name="default_web_client_id">URL GOES HERE</string>
+    <string name="your_profile_bio_goes_here">Your profile bio goes here...</string>
+    <string name="reviewer_name">Reviewer Name</string>
+    <string name="review_comment">Review Comment</string>
+    <string name="reviewtimestamp">ReviewTimeStamp</string>
+    <string name="https_us_central1_aipitstop_413922_cloudfunctions_net_aipitstopfunc">CLOUD URL</string>
+    <string name="write_your_review">Write your review</string>
+    <string name="submit_review">Submit Review</string>
+    <string name="accept_gig">Accept Gig</string>
+    <string name="budget_100">Budget: $100</string>
+    <string name="paypal_api">API KEY</string>
+    <string name="no_reviews">No Reviews</string>
+    <string name="chatgpt_api">API KEY</string>
+    <string name="enter_your_message">Enter your message</string>
+    <string name="overdue">Overdue</string>
+    <string name="mark_gig_as_completed">Mark Gig As Completed</string>
+    <string name="my_gigs">My Gigs</string>
+    <string name="delete_notification_button">Delete Notification Button</string>
+    <string name="notification">Notification</string>
+    <string name="txtProjectsCompleted">0</string>
+    <string name="txtNumberOfReviews">0</string>
+    <string name="credits_and_attributions">Credits And Attributions</string>
+    <string name="back_arrow_for_chat">Back arrow for chat</string>
+    <string name="profile_image_url">Profile Image URL</string>
+</resources>

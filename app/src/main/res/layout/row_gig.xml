@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <FrameLayout
+        android:id="@+id/frameStacklanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/linearColumnbookmark"
+            style="@style/groupStylewhite_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginEnd="@dimen/_6pxh"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/btnDelete"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                app:srcCompat="@android:drawable/btn_dialog" />
+
+            <LinearLayout
+                android:id="@+id/linearRowlanguage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_14pxh"
+                android:layout_marginTop="@dimen/_16pxv"
+                android:layout_marginEnd="@dimen/_14pxh"
+                android:gravity="start"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/linearColumnlanguage"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="0.95"
+                    android:gravity="start"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/gigTitle"
+                        style="@style/txtRobotoromanbold15"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="@dimen/_10pxh"
+                        android:ellipsize="end"
+                        android:singleLine="true"
+                        android:text="@string/msg_need_ui_designe"
+                        tools:text="@string/msg_need_ui_designe" />
+
+                    <TextView
+                        android:id="@+id/gigBudget"
+                        style="@style/txtRobotoregular12"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_1pxh"
+                        android:layout_marginTop="@dimen/_2pxv"
+                        android:layout_marginEnd="@dimen/_10pxh"
+                        android:ellipsize="end"
+                        android:singleLine="true"
+                        android:text="@string/budget_100"
+                        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        tools:text="@string/budget_100" />
+
+                    <TextView
+                        android:id="@+id/gigTime"
+                        style="@style/txtRobotoromanthin10"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_1pxh"
+                        android:layout_marginTop="@dimen/_2pxv"
+                        android:layout_marginEnd="@dimen/_10pxh"
+                        android:ellipsize="end"
+                        android:singleLine="true"
+                        android:text="@string/msg_posted_12_mins"
+                        tools:text="@string/msg_posted_12_mins" />
+
+                    <TextView
+                        android:id="@+id/overdueTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/overdue"
+                        android:textColor="#000000" />
+
+                    <TextView
+                        android:id="@+id/txtMore"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="More..."
+                        android:textColor="#3F51B5" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/gigDescription"
+                style="@style/txtRobotoromanregular13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_16pxh"
+                android:layout_marginTop="@dimen/_10pxv"
+                android:layout_marginEnd="@dimen/_16pxh"
+                android:layout_marginBottom="@dimen/_50pxv"
+                android:text="@string/msg_design_a_user_i"
+                tools:text="@string/msg_design_a_user_i" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/linearRowuiux"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center"
+            android:layout_marginStart="@dimen/_3pxh"
+            android:layout_marginTop="@dimen/_14pxv"
+            android:layout_marginBottom="@dimen/_14pxv"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/catTagOne"
+                style="@style/btnSolidRounded"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_23pxv"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:paddingStart="@dimen/_12pxh"
+                android:paddingTop="@dimen/_3pxv"
+                android:paddingEnd="@dimen/_12pxh"
+                android:paddingBottom="@dimen/_3pxv"
+                android:singleLine="true"
+                android:textAllCaps="false"
+                tools:text="@string/lbl_ui_ux"
+                android:text="" />
+
+            <TextView
+                android:id="@+id/catTagTwo"
+                style="@style/txtSolidRounded"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_12pxh"
+                android:layout_weight="0.28"
+                android:ellipsize="end"
+                android:paddingStart="@dimen/_12pxh"
+                android:paddingTop="@dimen/_4pxv"
+                android:paddingEnd="@dimen/_12pxh"
+                android:paddingBottom="@dimen/_2pxv"
+                android:singleLine="true"
+                tools:text="@string/lbl_app_design"
+                android:text="" />
+
+            <TextView
+                android:id="@+id/catTagThree"
+                style="@style/txtSolidRounded"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_12pxh"
+                android:layout_weight="0.19"
+                android:ellipsize="end"
+                android:paddingStart="@dimen/_12pxh"
+                android:paddingTop="@dimen/_4pxv"
+                android:paddingEnd="@dimen/_12pxh"
+                android:paddingBottom="@dimen/_2pxv"
+                android:singleLine="true"
+                tools:text="@string/lbl_figma"
+                android:text="" />
+
+            <TextView
+                android:id="@+id/catTagFour"
+                style="@style/txtSolidRounded"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_12pxh"
+                android:layout_weight="0.34"
+                android:ellipsize="end"
+                android:paddingStart="@dimen/_12pxh"
+                android:paddingTop="@dimen/_4pxv"
+                android:paddingEnd="@dimen/_13pxh"
+                android:paddingBottom="@dimen/_2pxv"
+                android:singleLine="true"
+                tools:text="@string/lbl_layout_design"
+                android:text="" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

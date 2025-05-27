@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Copyright Brock Lynch 2023-2024
+
+    This file is part of AIPitStop.
+
+    AIPitStop is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+    AIPitStop is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License along with AIPitStop. If not, see <https://www.gnu.org/licenses/>.
+-->
+<layout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <data/>
+    <LinearLayout android:gravity="center_horizontal"
+        android:id="@+id/linearRegister"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent" android:orientation="vertical">
+        <FrameLayout android:gravity="start"
+            android:id="@+id/frameSignin"
+            android:layout_height="match_parent"
+            android:layout_width="match_parent" style="@style/groupStylewhite_6">
+
+            <FrameLayout
+                android:id="@+id/frameBG"
+                style="@style/groupStylered_50cornerRadius"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="start">
+
+                <ImageView
+                    android:id="@+id/imageGroup3031"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="start"
+                    android:layout_marginTop="@dimen/_44pxv"
+                    android:scaleType="fitXY"
+                    tools:ignore="ContentDescription"
+                    android:src="@drawable/img_group3031"
+                    tools:src="@drawable/img_group3031" />
+
+                <TextView
+                    android:id="@+id/txtCredit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:text="@string/credits_and_attributions"
+                    android:textAlignment="center"
+                    android:textAllCaps="true"
+                    android:textColor="#95A6E3"
+                    android:textStyle="bold" />
+
+            </FrameLayout>
+
+            <LinearLayout
+                android:id="@+id/btnForgotPassword"
+                style="@style/groupStyleindigo_200"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txtContinue"
+                    style="@style/txtSFProDisplayregular16_1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_48pxh"
+                    android:layout_marginTop="@dimen/_31pxv"
+                    android:layout_marginBottom="@dimen/_28pxv"
+                    android:layout_weight="0.85"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="@dimen/_4pxh"
+                    android:singleLine="true"
+                    android:text="@string/lbl_forgot_password"
+                    android:textSize="20sp"
+                    tools:text="@string/lbl_forgot_password" />
+
+                <ImageView
+                    android:id="@+id/imageArrowleft"
+                    android:layout_width="@dimen/_19pxh"
+                    android:layout_height="@dimen/_16pxh"
+                    android:layout_marginStart="@dimen/_14pxh"
+                    android:layout_marginTop="@dimen/_32pxv"
+                    android:layout_marginEnd="@dimen/_52pxh"
+                    android:layout_marginBottom="@dimen/_32pxv"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/img_arrowleft"
+                    tools:ignore="ContentDescription"
+                    tools:src="@drawable/img_arrowleft" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|center"
+                android:layout_marginStart="@dimen/_22pxh"
+                android:layout_marginTop="@dimen/_60pxv"
+                android:layout_marginEnd="@dimen/_22pxh"
+                android:layout_marginBottom="@dimen/_60pxv"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/btnClose"
+                    android:layout_width="@dimen/_54pxh"
+                    android:layout_height="@dimen/_54pxh"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:background="@drawable/rectangle_gradient_s_purple_500_c_amber_600_e_yellow_500_radius_27"
+                    android:contentDescription="@string/content_desc_image_rectangle"
+                    android:paddingHorizontal="@dimen/_8pxh"
+                    android:paddingVertical="@dimen/_8pxv"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_close" />
+
+                <TextView
+                    android:id="@+id/txtWelcome"
+                    style="@style/txtSFProDisplaybold42"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_26pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:ellipsize="end"
+                    android:lineSpacingExtra="@dimen/_9pxh"
+                    android:singleLine="true"
+                    android:text="@string/lbl_welcome"
+                    tools:text="@string/lbl_welcome" />
+
+                <LinearLayout
+                    android:id="@+id/linearRowletsstartwit"
+                    android:layout_width="match_parent"
+                    android:layout_height="96dp"
+                    android:layout_marginTop="@dimen/_2pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:gravity="start"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/txtLetsstartwit"
+                        style="@style/txtSFProDisplayregular28"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_1pxv"
+                        android:layout_weight="0.87"
+                        android:ellipsize="none"
+                        android:lineSpacingExtra="@dimen/_6pxh"
+                        android:singleLine="false"
+                        android:text="@string/msg_let_s_start_wit"
+                        tools:text="@string/msg_let_s_start_wit" />
+
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/txtEmail"
+                    style="@style/txtSFProDisplayregular20_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_64pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:contentDescription="@string/email"
+                    android:ellipsize="end"
+                    android:hint="@string/email"
+                    android:lineSpacingExtra="@dimen/_4pxh"
+                    android:singleLine="true"
+                    android:textSize="20sp"
+                    android:theme="@style/EditTextStyle" />
+
+                <EditText
+                    android:id="@+id/txtPassword"
+                    style="@style/txtSFProDisplayregular20_1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_40pxv"
+                    android:layout_marginEnd="@dimen/_10pxh"
+                    android:contentDescription="@string/password"
+                    android:ellipsize="end"
+                    android:hint="@string/password"
+                    android:lineSpacingExtra="@dimen/_4pxh"
+                    android:inputType="textPassword"
+                    android:singleLine="true"
+                    android:textSize="20sp"
+                    android:theme="@style/EditTextStyle" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnRegisterSubmit"
+                    style="@style/btnSolidRounded_2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:contentDescription="@string/lbl_register"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:lineSpacingExtra="@dimen/_4pxh"
+                    android:paddingStart="@dimen/_30pxh"
+                    android:paddingEnd="@dimen/_30pxh"
+                    android:paddingBottom="@dimen/_15pxv"
+                    android:singleLine="true"
+                    android:text="@string/lbl_register"
+                    android:textAllCaps="false"
+                    android:textSize="20sp"
+                    tools:text="@string/lbl_register" />
+
+                <LinearLayout
+                    android:id="@+id/linearRowlinesix"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_54pxh"
+                    android:layout_marginTop="@dimen/_27pxv"
+                    android:layout_marginEnd="@dimen/_54pxh"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:id="@+id/lineLineSix"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/_1pxv"
+                        android:layout_marginTop="@dimen/_7pxv"
+                        android:layout_marginBottom="@dimen/_8pxv"
+                        android:layout_weight="0.3"
+                        android:background="@color/bluegray_700_6c" />
+
+                    <TextView
+                        android:id="@+id/txtOrsigninwith"
+                        style="@style/txtSFProDisplayregular14"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_10pxh"
+                        android:layout_weight="0.39"
+                        android:ellipsize="end"
+                        android:lineSpacingExtra="@dimen/_3pxh"
+                        android:singleLine="true"
+                        android:text="@string/lbl_or_sign_in_with"
+                        android:textSize="15sp"
+                        tools:text="@string/lbl_or_sign_in_with" />
+
+                    <View
+                        android:id="@+id/lineLineSeven"
+                        android:layout_width="0dp"
+                        android:layout_height="@dimen/_1pxv"
+                        android:layout_marginStart="@dimen/_10pxh"
+                        android:layout_marginTop="@dimen/_7pxv"
+                        android:layout_marginBottom="@dimen/_8pxv"
+                        android:layout_weight="0.31"
+                        android:background="@color/bluegray_700_6c" />
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/imageSocial"
+                    android:layout_width="@dimen/_152pxh"
+                    android:layout_height="@dimen/_44pxh"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginStart="@dimen/_54pxh"
+                    android:layout_marginTop="@dimen/_19pxv"
+                    android:layout_marginEnd="@dimen/_54pxh"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/img_social"
+                    tools:ignore="ContentDescription"
+                    tools:src="@drawable/img_social" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</layout>

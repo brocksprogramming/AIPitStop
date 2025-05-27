@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        tools:context=".ui.AddGigFragment">
+
+        <LinearLayout
+            android:id="@+id/linearAddGig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rectangle_bg_amber_100"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/gigBackArrow"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="start"
+                app:srcCompat="@drawable/img_arrowleft_gray_903" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                app:cardCornerRadius="50dp">
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_gravity="center_horizontal|center_vertical"
+                    app:srcCompat="@drawable/aipitstopicon" />
+            </androidx.cardview.widget.CardView>
+
+            <EditText
+                android:id="@+id/editTextGigTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/lbl_gig_title"
+                android:inputType="text"
+                android:textColorLink="#000000"
+                android:theme="@style/EditTextStyle" />
+
+            <EditText
+                android:id="@+id/editTextGigDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/lbl_gig_description"
+                android:inputType="textMultiLine"
+                android:lines="4"
+                android:textColorLink="#000000"
+                android:theme="@style/EditTextStyle" />
+
+            <EditText
+                android:id="@+id/editTextEstimatedCompletion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/lbl_estimated_completion"
+                android:inputType="number"
+                android:textColorLink="#000000"
+                android:theme="@style/EditTextStyle" />
+
+            <EditText
+                android:id="@+id/editTextRate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/lbl_rate_per_hour"
+                android:inputType="numberDecimal"
+                android:textColorLink="#000000"
+                android:theme="@style/EditTextStyle" />
+
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/category" />
+
+            <Spinner
+                android:id="@+id/spinnerAddGig"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:id="@+id/linearRowuiux"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center"
+                android:layout_marginStart="@dimen/_3pxh"
+                android:layout_marginTop="@dimen/_14pxv"
+                android:layout_marginBottom="@dimen/_14pxv"
+                android:orientation="horizontal">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/catTagOne"
+                    style="@style/btnSolidRounded"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:ellipsize="end"
+                    android:gravity="center"
+                    android:paddingStart="@dimen/_12pxh"
+                    android:paddingTop="@dimen/_3pxv"
+                    android:paddingEnd="@dimen/_12pxh"
+                    android:paddingBottom="@dimen/_3pxv"
+                    android:singleLine="true"
+                    android:text="@string/lbl_ui_ux"
+                    android:textAllCaps="false"
+                    android:textSize="14sp"
+                    tools:text="@string/lbl_ui_ux" />
+
+                <TextView
+                    android:id="@+id/catTagTwo"
+                    style="@style/txtSolidRounded"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/_12pxh"
+                    android:layout_weight="0.28"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:paddingStart="@dimen/_12pxh"
+                    android:paddingTop="@dimen/_4pxv"
+                    android:paddingEnd="@dimen/_12pxh"
+                    android:paddingBottom="@dimen/_2pxv"
+                    android:singleLine="true"
+                    android:text="@string/lbl_app_design"
+                    android:textSize="14sp"
+                    tools:text="@string/lbl_app_design" />
+
+                <TextView
+                    android:id="@+id/catTagThree"
+                    style="@style/txtSolidRounded"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/_12pxh"
+                    android:layout_weight="0.19"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:paddingStart="@dimen/_12pxh"
+                    android:paddingTop="@dimen/_4pxv"
+                    android:paddingEnd="@dimen/_12pxh"
+                    android:paddingBottom="@dimen/_2pxv"
+                    android:singleLine="true"
+                    android:text="@string/lbl_figma"
+                    android:textSize="14sp"
+                    tools:text="@string/lbl_figma" />
+
+                <TextView
+                    android:id="@+id/catTagFour"
+                    style="@style/txtSolidRounded"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/_12pxh"
+                    android:layout_weight="0.34"
+                    android:ellipsize="end"
+                    android:gravity="center_vertical"
+                    android:paddingStart="@dimen/_12pxh"
+                    android:paddingTop="@dimen/_4pxv"
+                    android:paddingEnd="@dimen/_13pxh"
+                    android:paddingBottom="@dimen/_2pxv"
+                    android:singleLine="true"
+                    android:text="@string/lbl_layout_design"
+                    android:textSize="14sp"
+                    tools:text="@string/lbl_layout_design" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSubmitGig"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="@string/lbl_submit_gig" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
